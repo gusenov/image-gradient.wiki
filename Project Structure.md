@@ -8,6 +8,7 @@ recognition
 │       └───java
 │           └───recognition
 │               ├───convolution
+│               │   ├───ReceptiveFieldTest.java
 │               ├───segmentation
 │               └───RecognitionTest.java
 └───pom.xml
